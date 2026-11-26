@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulbul Hasan | Personal Portfolio</title>
+  <meta name="description" content="Bulbul Hasan, Computer Science and Engineering student at Daffodil International University and documentary photographer.">
+  <meta name="author" content="Bulbul Hasan">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Bricolage Grotesque (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Bulbul Hasan, home page">
+        <span class="brand-mark" aria-hidden="true">bh</span>
+        <span class="brand-name">Bulbul Hasan</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">Dark</span>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero: name, headline, introduction, polaroid photo stack -->
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="hero-name">Md. Bulbul Hasan</p>
+        <h1 id="hero-title">I explore technology. <span>I document life.</span></h1>
+        <p class="lead">
+          I'm Bulbul Hasan, a Computer Science and Engineering student at
+          Daffodil International University. I am interested in technology,
+          analytical thinking and creative storytelling. Through academic
+          projects and photography, I enjoy exploring problems, ideas and
+          everyday human experiences.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn">Explore My Work <span aria-hidden="true">→</span></a>
+          <a href="about.html" class="btn btn--ghost">More About Me</a>
+        </div>
+        <ul class="hero-chips" aria-label="Quick details">
+          <li class="chip"><span aria-hidden="true">📍</span> Dhaka, Bangladesh</li>
+          <li class="chip"><span aria-hidden="true">🎓</span> Daffodil International University</li>
+        </ul>
+      </div>
+
+      <!-- Photo stack: click a photo (or the round button) to bring the next one to the front -->
+      <div class="hero-visual">
+        <div class="photo-stack" data-stack>
+          <figure class="polaroid" data-pos="0">
+            <div class="media media--portrait" data-label="images/profile.jpg">
+              <img src="images/profile.jpg" alt="Portrait of Bulbul Hasan in a dark suit and tie" width="800" height="1000">
+            </div>
+          </figure>
+          <figure class="polaroid" data-pos="1">
+            <div class="media media--portrait" data-label="images/gallery/street-01.jpg">
+              <img class="focus-left" src="images/gallery/street-01.jpg" alt="A man on crutches waits beside fast-moving traffic at Karwan Bazar, Dhaka" width="800" height="1000">
+            </div>
+          </figure>
+          <figure class="polaroid" data-pos="2">
+            <div class="media media--portrait" data-label="images/gallery/everyday-01.jpg">
+              <img src="images/gallery/everyday-01.jpg" alt="Two laughing children play in a puddle at Gabtoli while workers carry sand behind them" width="800" height="1000">
+            </div>
+          </figure>
+          <figure class="polaroid" data-pos="3">
+            <div class="media media--portrait" data-label="images/gallery/street-02.jpg">
+              <img src="images/gallery/street-02.jpg" alt="Passengers seen through the glass doors of a Dhaka Metro carriage" width="800" height="1000">
+            </div>
+          </figure>
+          <button type="button" class="stack-next" aria-label="Show next photo">↻</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick facts -->
+    <section class="container reveal" aria-label="Quick facts">
+      <dl class="stats">
+        <div><dt>Projects</dt><dd>03</dd></div>
+        <div><dt>Photography awards and exhibitions</dt><dd>06</dd></div>
+        <div><dt>Contest wins in 2026</dt><dd>02</dd></div>
+        <div><dt>Vice President, DIUPS</dt><dd><em>2026-27</em></dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <!-- ===== Site footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Bulbul Hasan</p>
+      <ul class="footer-social">
+        <li><a href="https://www.linkedin.com/in/bulbulhasan22" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/hasulala22" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/its.bulbul22/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

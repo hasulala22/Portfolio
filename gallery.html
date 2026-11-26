@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Bulbul Hasan</title>
+  <meta name="description" content="A photography journal by Bulbul Hasan: street stories, everyday life, travel and architecture.">
+  <meta name="author" content="Bulbul Hasan">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Bricolage Grotesque (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Bulbul Hasan, home page">
+        <span class="brand-mark" aria-hidden="true">bh</span>
+        <span class="brand-name">Bulbul Hasan</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">Dark</span>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="container page-intro">
+      <h1>A journal of <em>ordinary</em> moments.</h1>
+      <p class="lead">Street stories, everyday life, places and culture. I believe a camera doesn't have to be professional to tell a powerful story, so most of these frames were made on my phone and edited in Lightroom. Select any photograph to view it larger.</p>
+    </section>
+
+    <section class="section--dark gallery-section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="visually-hidden">Photographs</h2>
+
+        <div class="filter-bar" role="group" aria-label="Filter photographs by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="street" aria-pressed="false">Street Stories</button>
+          <button type="button" class="filter-btn" data-filter="everyday" aria-pressed="false">Everyday Life</button>
+          <button type="button" class="filter-btn" data-filter="travel" aria-pressed="false">Travel &amp; Places</button>
+          <button type="button" class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture &amp; Culture</button>
+        </div>
+
+        <!--
+          HOW TO ADD A PHOTO
+          1. Put the image in images/gallery/
+          2. Copy one <figure class="gallery-item"> block below
+          3. Change data-category (street, everyday, travel or architecture),
+             the src, alt text, title, location, year and caption.
+        -->
+        <div class="gallery">
+        <figure class="gallery-item reveal" data-category="street">
+          <button type="button" aria-label="Open photo larger: Fast City, Steady Courage">
+            <span class="media" data-label="images/gallery/street-01.jpg">
+              <img src="images/gallery/street-01.jpg" alt="A man on crutches waits beside fast-moving traffic at Karwan Bazar, Dhaka" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Street Stories · Karwan Bazar, Dhaka · 2026</span>
+            <span class="caption-title">Fast City, Steady Courage</span>
+            <span class="photo-caption">A man on crutches waits beside the rush of Karwan Bazar traffic. Winner of the BUFT Frames of Freedom National Photography Contest 2026.</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-category="street">
+          <button type="button" aria-label="Open photo larger: Metro Window">
+            <span class="media media--portrait" data-label="images/gallery/street-02.jpg">
+              <img src="images/gallery/street-02.jpg" alt="Passengers seen through the glass doors of a Dhaka Metro carriage" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Street Stories · Dhaka Metro · 2026</span>
+            <span class="caption-title">Metro Window</span>
+            <span class="photo-caption">Passengers framed by the doors and glass of a Dhaka Metro carriage.</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-category="everyday">
+          <button type="button" aria-label="Open photo larger: Where Innocence Meets Reality">
+            <span class="media" data-label="images/gallery/everyday-01.jpg">
+              <img src="images/gallery/everyday-01.jpg" alt="Two laughing children play in a puddle while workers carry sand on their heads behind them at Gabtoli" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Everyday Life · Gabtoli, Dhaka · 2026</span>
+            <span class="caption-title">Where Innocence Meets Reality</span>
+            <span class="photo-caption">Two children play in a puddle while workers carry sand behind them. First Prize at the Leo Club Dhaka Paltan Heritage Photography Competition 2026.</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-category="everyday">
+          <button type="button" aria-label="Open photo larger: Window Seat">
+            <span class="media" data-label="images/gallery/everyday-02.jpg">
+              <img src="images/gallery/everyday-02.jpg" alt="A passenger leans out of a bus window in Dhaka traffic, his face reflected in the glass" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Everyday Life · Dhaka · 2026</span>
+            <span class="caption-title">Window Seat</span>
+            <span class="photo-caption">A passenger leans out of a bus window in traffic, his reflection caught in the glass beside him.</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-category="travel">
+          <button type="button" aria-label="Open photo larger: Touch of Concrete in the World of Mist">
+            <span class="media" data-label="images/gallery/travel-01.jpg">
+              <img src="images/gallery/travel-01.jpg" alt="An unfinished building rises above trees covered in morning fog" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Travel &amp; Places · Dhaka · 2025</span>
+            <span class="caption-title">Touch of Concrete in the World of Mist</span>
+            <span class="photo-caption">An unfinished building rises out of the morning fog. Selected for Shutter Stories Season IV and exhibited at the National Art Gallery in 2026.</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-category="travel">
+          <button type="button" aria-label="Open photo larger: Horse on the Shore">
+            <span class="media" data-label="images/gallery/travel-02.jpg">
+              <img src="images/gallery/travel-02.jpg" alt="A boy leads a decorated white horse along the beach at Cox's Bazar" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Travel &amp; Places · Cox's Bazar · 2026</span>
+            <span class="caption-title">Horse on the Shore</span>
+            <span class="photo-caption">A young boy leads a decorated horse along the beach while another boy walks past.</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-category="architecture">
+          <button type="button" aria-label="Open photo larger: Yellow Wagon">
+            <span class="media" data-label="images/gallery/architecture-01.jpg">
+              <img src="images/gallery/architecture-01.jpg" alt="A man in a red shirt walks past a bright yellow freight wagon in front of a white building" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Architecture &amp; Culture · Dhaka · 2026</span>
+            <span class="caption-title">Yellow Wagon</span>
+            <span class="photo-caption">A man in red walks past a yellow freight wagon, with a tall building lined with windows behind.</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-category="architecture">
+          <button type="button" aria-label="Open photo larger: Rakher Upobash">
+            <span class="media" data-label="images/gallery/architecture-02.jpg">
+              <img src="images/gallery/architecture-02.jpg" alt="A man blows a horn among devotees seated with oil lamps and smoke during Rakher Upobash" loading="lazy">
+            </span>
+          </button>
+          <figcaption>
+            <span class="photo-meta">Architecture &amp; Culture · Narayanganj · 2023</span>
+            <span class="caption-title">Rakher Upobash</span>
+            <span class="photo-caption">Devotees sit among oil lamps and smoke on the night of Rakher Upobash.</span>
+          </figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="container section" aria-labelledby="awards-title">
+      <div class="section-head">
+        <h2 id="awards-title">Achievements</h2>
+      </div>
+      <ul class="awards">
+        <li class="reveal">
+          <span class="award-name">BUFT Frames of Freedom National Photography Contest 2026</span>
+          <span class="award-result">Winner</span>
+        </li>
+        <li class="reveal">
+          <span class="award-name">Leo Club Dhaka Paltan Heritage Photography Competition 2026</span>
+          <span class="award-result">First Prize</span>
+        </li>
+        <li class="reveal">
+          <span class="award-name">Shutter Stories Season IV, UIU Photographic Society 2026</span>
+          <span class="award-result">Exhibited at National Art Gallery</span>
+        </li>
+        <li class="reveal">
+          <span class="award-name">NSTU Bangla Darpan 2026</span>
+          <span class="award-result">Two photographs selected</span>
+        </li>
+        <li class="reveal">
+          <span class="award-name">SAUPS Photography Exhibition 2025</span>
+          <span class="award-result">Selected for exhibition</span>
+        </li>
+        <li class="reveal">
+          <span class="award-name">DIU Beautiful Campus Photography Contest 2023</span>
+          <span class="award-result">Selected for exhibition</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Lightbox (hidden until a photo is clicked; filled in by script.js) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <span class="lightbox-counter" aria-live="polite"></span>
+    <button type="button" class="lightbox-btn lightbox-close" aria-label="Close photo viewer">&times;</button>
+    <button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous photo">&larr;</button>
+    <figure class="lightbox-figure">
+      <div class="media" data-label="">
+        <img class="lightbox-img" src="images/favicon.svg" alt="">
+      </div>
+      <figcaption>
+        <span class="photo-meta lightbox-meta"></span>
+        <span class="caption-title lightbox-title"></span>
+        <span class="lightbox-caption"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-btn lightbox-next" aria-label="Next photo">&rarr;</button>
+  </div>
+
+  <!-- ===== Site footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Bulbul Hasan</p>
+      <ul class="footer-social">
+        <li><a href="https://www.linkedin.com/in/bulbulhasan22" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/hasulala22" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/its.bulbul22/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

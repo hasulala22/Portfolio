@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Bulbul Hasan</title>
+  <meta name="description" content="Software projects by Bulbul Hasan, including a university bus management system and Taskly.">
+  <meta name="author" content="Bulbul Hasan">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Bricolage Grotesque (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Bulbul Hasan, home page">
+        <span class="brand-mark" aria-hidden="true">bh</span>
+        <span class="brand-name">Bulbul Hasan</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">Dark</span>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="container page-intro">
+      <h1>Problems worth <em>solving.</em></h1>
+      <p class="lead">A few software projects I have built, from campus transport to everyday task management. Select a project to see its code on GitHub.</p>
+    </section>
+
+    <section class="container section" aria-label="Projects">
+      <div class="project-grid">
+
+        <a class="project-card reveal" id="project-bus" href="https://github.com/hasulala22/university_bus_management_system" target="_blank" rel="noopener noreferrer">
+          <div class="media media--wide" data-label="images/projects/project-bus.jpg">
+            <img src="images/projects/project-bus.jpg" alt="Sign-in screen of the Daffodil Bus Management System" width="1376" height="768" loading="lazy">
+          </div>
+          <h2>University Bus Management System <span class="project-link-icon" aria-hidden="true">↗</span></h2>
+          <p>A university transportation management solution addressing a practical problem faced by students.</p>
+          <span class="visually-hidden">(opens the GitHub repository in a new tab)</span>
+        </a>
+
+        <a class="project-card reveal" id="project-taskly" href="https://github.com/hasulala22/Taskly" target="_blank" rel="noopener noreferrer">
+          <div class="media media--wide" data-label="images/projects/project-taskly.jpg">
+            <img src="images/projects/project-taskly.jpg" alt="Login screen of the Taskly app" width="928" height="897" loading="lazy">
+          </div>
+          <h2>Taskly <span class="project-link-icon" aria-hidden="true">↗</span></h2>
+          <p>A to-do list and task management app that turns messages into actions.</p>
+          <span class="visually-hidden">(opens the GitHub repository in a new tab)</span>
+        </a>
+
+        <!-- Add href, target and rel here once the GitHub repository is public -->
+        <article class="project-card reveal" id="project-hospital">
+          <div class="media media--wide" data-label="images/projects/project-hospital.jpg">
+            <img src="images/projects/project-hospital.jpg" alt="Welcome screen of the Hospital Management System" width="417" height="405" loading="lazy">
+          </div>
+          <h2>Hospital Management System</h2>
+          <p>A software project designed to organize hospital information and management processes.</p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Site footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Bulbul Hasan</p>
+      <ul class="footer-social">
+        <li><a href="https://www.linkedin.com/in/bulbulhasan22" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/hasulala22" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/its.bulbul22/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

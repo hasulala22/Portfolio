@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Bulbul Hasan</title>
+  <meta name="description" content="Get in touch with Bulbul Hasan for work, academic or collaboration opportunities.">
+  <meta name="author" content="Bulbul Hasan">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Bricolage Grotesque (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Bulbul Hasan, home page">
+        <span class="brand-mark" aria-hidden="true">bh</span>
+        <span class="brand-name">Bulbul Hasan</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">Dark</span>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="container page-intro">
+      <h1>Let's start a <em>conversation.</em></h1>
+      <p class="lead">For work, academic collaboration or photography, send a note using the form or reach me directly through the links below.</p>
+    </section>
+
+    <section class="container section contact-layout" aria-label="Contact details and form">
+
+      <!-- Direct contact details -->
+      <div class="reveal">
+        <h2>Reach me directly</h2>
+        <ul class="contact-list">
+          <li>
+            <span>Email</span>
+            <a href="mailto:hasanbulbul206@gmail.com">hasanbulbul206@gmail.com</a>
+          </li>
+          <li>
+            <span>LinkedIn</span>
+            <a href="https://www.linkedin.com/in/bulbulhasan22" target="_blank" rel="noopener noreferrer">linkedin.com/in/bulbulhasan22 ↗</a>
+          </li>
+          <li>
+            <span>GitHub</span>
+            <a href="https://github.com/hasulala22" target="_blank" rel="noopener noreferrer">github.com/hasulala22 ↗</a>
+          </li>
+          <li>
+            <span>Instagram</span>
+            <a href="https://www.instagram.com/its.bulbul22/" target="_blank" rel="noopener noreferrer">@its.bulbul22 ↗</a>
+          </li>
+        </ul>
+
+        <p class="notice">
+          <strong>Please note:</strong> this form demonstrates frontend validation only.
+          Messages are checked in your browser but are not sent or stored yet.
+          For now, please use email to contact me.
+        </p>
+      </div>
+
+      <!-- Contact form: validated by JavaScript (js/script.js → initContactForm) -->
+      <form id="contact-form" class="contact-form reveal" action="#" method="post" novalidate>
+        <h2>Send a message</h2>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="fullname">Full name <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="fullname" name="fullname" autocomplete="name" required aria-describedby="fullname-error">
+            <p class="error-msg" id="fullname-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error-msg" id="email-error"></p>
+          </div>
+        </div>
+
+        <fieldset class="field" aria-describedby="purpose-error">
+          <legend>Purpose of contact <span class="required" aria-hidden="true">*</span></legend>
+          <div class="choice-group">
+            <label class="choice"><input type="radio" name="purpose" value="work"> Work</label>
+            <label class="choice"><input type="radio" name="purpose" value="academic"> Academic</label>
+            <label class="choice"><input type="radio" name="purpose" value="collaboration"> Collaboration</label>
+          </div>
+          <p class="error-msg" id="purpose-error"></p>
+        </fieldset>
+
+        <fieldset class="field" aria-describedby="interest-error">
+          <legend>Area of interest <span class="required" aria-hidden="true">*</span></legend>
+          <div class="choice-group">
+            <label class="choice"><input type="checkbox" name="interest" value="technology"> Technology</label>
+            <label class="choice"><input type="checkbox" name="interest" value="photography"> Photography</label>
+            <label class="choice"><input type="checkbox" name="interest" value="other"> Other</label>
+          </div>
+          <p class="error-msg" id="interest-error"></p>
+        </fieldset>
+
+        <div class="field">
+          <label for="subject">Subject <span class="required" aria-hidden="true">*</span></label>
+          <select id="subject" name="subject" required aria-describedby="subject-error">
+            <option value="" selected disabled>Choose a subject</option>
+            <option value="general">General Inquiry</option>
+            <option value="project">Project Discussion</option>
+            <option value="photography">Photography Request</option>
+            <option value="academic">Academic Collaboration</option>
+            <option value="other">Other</option>
+          </select>
+          <p class="error-msg" id="subject-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" required aria-describedby="message-hint message-error"></textarea>
+          <p class="field-hint" id="message-hint">
+            <span>Minimum 20 characters</span>
+            <span id="message-count">0 characters</span>
+          </p>
+          <p class="error-msg" id="message-error"></p>
+        </div>
+
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+        <div>
+          <button type="submit" class="btn">Send message</button>
+        </div>
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- ===== Site footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Bulbul Hasan</p>
+      <ul class="footer-social">
+        <li><a href="https://www.linkedin.com/in/bulbulhasan22" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/hasulala22" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/its.bulbul22/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
