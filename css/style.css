@@ -743,7 +743,6 @@ figcaption {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: min(270px, 60%);
   padding: 12px 12px 40px;
   border-radius: 6px;
   background: #fff;
@@ -764,10 +763,10 @@ figcaption {
   transform: translate(-62%, -53%) rotate(-1deg);
 }
 
-/* Keep the subject in frame when a landscape photo is cropped to portrait */
-.focus-left {
-  object-position: 12% center;
-}
+/* Each photo keeps its own shape: square portrait, landscape or tall */
+.polaroid--square    { width: min(270px, 60%); }
+.polaroid--landscape { width: min(320px, 70%); }
+.polaroid--portrait  { width: min(220px, 50%); }
 
 .stack-next {
   position: absolute;
@@ -821,11 +820,6 @@ figcaption {
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.1;
-}
-
-.stats dd em {
-  color: var(--color-accent);
-  font-style: normal;
 }
 
 @media (max-width: 960px) {
@@ -1533,13 +1527,6 @@ body.no-scroll {
   color: var(--color-accent);
 }
 
-.notice {
-  margin-top: var(--space-5);
-  padding: var(--space-4) var(--space-5);
-  border-radius: var(--radius);
-  background: var(--color-warm-soft);
-  font-size: var(--text-sm);
-}
 
 .contact-form {
   display: grid;
